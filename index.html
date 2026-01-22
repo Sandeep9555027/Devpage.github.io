@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .hexagon {
+            clip-path: polygon(25% 0%,
+                    75% 0%,
+                    100% 50%,
+                    75% 95%,
+                    25% 95%,
+                    0% 50%);
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+
+
+    <div class="bg-blue-300 shadow-md absolute sticky top-0 z-50 bg-white ">
+        <div class="flex flex-col md:flex-row justify-between bg-black text-gray-400  px-4 py-1">
+            <div class="hidden md:flex w-1/2 items-center space-x-3 ">
+                <h3 class=" flex items-center gap-1"><i class="fa-solid fa-code"></i>freelancing</h3>
+                <h3 class="flex items-center gap-1"><i class="fa-solid fa-laptop"></i>Web Development</h3>
+                <h3 class="flex items-center gap-1"><i class="fa-solid fa-mobile-screen"></i>App design</h3>
+            </div>
+            <div class=" flex flex-col sm:flex-row w-full md:w-1/2 justify-center md:justify-end items-center md:gap-5">
+                <a href="#"><i class="fa-regular fa-comment"></i>HIRE US</a>
+                <a href="#"><i class="fa-solid fa-phone"></i>+32453546567</a>
+                <a href="#">SATART PROJECT</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-shadow-md p-2">
+                    <h1><i class="fa-solid fa-people-group"></i>Developer Team</h1>
+                </div>
+
+
+                <nav class=" flex justify-end items-center hidden md:flex space-x-3">
+                    <ul class="flex space-x-4 p-2">
+                        <li><a href="#" class=" text-xl text-black hover:text-green-500">Home</a></li>
+                        <li><a href="#" class=" text-xl text-black hover:text-green-500">About Us</a></li>
+                        <li><a href="#" class=" text-xl text-black hover:text-green-500">Services</a></li>
+                        <li><a href="#" class=" text-xl text-black hover:text-green-500">Portofolio</a></li>
+                        <li><a href="#" class=" text-xl text-black hover:text-green-500">Team</a></li>
+                        <button class="bg-blue-500 text-white px-4 rounded hover:bg-blue-700">Hire me</button>
+                    </ul>
+                </nav>
+                <!-- Responsive menuBtn -->
+
+                <button id="menubtn" class="md:hidden text-2xl font-bold hover:scale-y-100">☰</button>
+            </div>
+        </div>
+
+        <!-- Mobile responsive menu -->
+
+        <div id="menuItem" class="hidden md:hidden space-y-3 bg-white">
+            <nav class="flex justify-start bg-white shadow-md p-4">
+                <ul class="style-none ">
+                    <li><a href="#" class="font-medium text-xl text-blue-500 hover:text-green-500">Home</a></li>
+                    <li><a href="#" class="font-medium text-xl text-blue-500 hover:text-green-500">About Us</a></li>
+                    <li><a href="#" class="font-medium text-xl text-blue-500 hover:text-green-500">Services</a></li>
+                    <li><a href="#" class="font-medium text-xl text-blue-500 hover:text-green-500">Portofolio</a></li>
+                    <li><a href="#" class="font-medium text-xl text-blue-500 hover:text-green-500">Team</a></li>
+                    <button class="bg-blue-500 text-white font-bold py-2 mt-2 px-2 rounded hover:bg-blue-700">Hire
+                        me</button>
+                </ul>
+
+            </nav>
+
+        </div>
+    </div>
+
+    <!-- Main Section  -->
+
+    <div class=" bg-slate-900 shadow-md flex justify-around ">
+        <div class="p-9 h-auto  md:h-96 mb-10 ">
+            <h4 class="text-green-500 font-medium mt-5">FREELANCING DEVELOPER TEAM</h4>
+            <H1 class="text-5xl font-bold text-white">We Build Your <br><span
+                    class="bg-gradient-to-l from-blue-400 to-indigo-800 bg-clip-text text-transparent font-bold">
+                    Dream Project
+                </span>
+            </H1>
+            <p class="text-gray-200 mt-2">We are dedicated team of skilled developers and students. We <br> turn your
+                ideas into fully functional websites and applications,<br> Affordable, professional, and future-ready.
+            </p>
+            <span>
+                <button
+                    class="bg-cyan-500 p-3 rounded mt-4 text-white text-shadow-md  hover:bg-red-600 transition duration-500 scale-y-100">Start
+                    Your Project
+                </button>
+                <button
+                    class="shadow-md p-3 rounded mt-4 text-white text-shadow-md  hover:bg-gray-300 transition duration-500 scale-y-100">View
+                    Our Work
+                </button>
+            </span>
+        </div>
+
+        <!-- side div for show-off -->
+
+        <div class=" hidden md:flex p-5 w-80 h-40 mt-28 m-10 bg-gray-500 animate-pulse rounded opacity-75">
+            <div class="mx-auto text-center ">
+                <i class="fa-solid fa-laptop text-5xl text-cyan-500"></i>
+                <h2 class="text-white text-4xl font-medium">Dev solutions</h2>
+                <h6>Web . App . Softwere</h6>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Feature of Team Memeber -->
+
+    <div class="bg-white p-9 mb-20">
+        <h1 class="text-center text-3xl font-medium mb-5 underline">Who We Are</h1>
+        <div class=" p-20 text-center shadow-2xl">
+            <p>We are Study Dev Team, a collective of passionate developers, designers and Problem solvers What started
+                as a study group has evolved into a full-service freelance team. We combine our drivers skils to build
+                robust softwere solutions for clients worldwide. Wheather you need a simple portofolio or a complex
+                bussiness app. we have the team to handle it.</p>
+        </div>
+    </div>
+
+    <!-- Client Services -->
+
+
+    <section class="bg-gray-100 p-9">
+        <div class="max-w-6xl mx-auto shadow-2xl rounded-2xl p-4 md:p-12">
+            <h4 class="text-center text-green-500 hover:underline">WHAT WE DO</h4>
+            <h1 class="text-center font-bold text-3xl underline">Client Services</h1>
+            <h3 class="text-center">Professional development Services tailored to your business needs</h3>
+            <div class="grid md:grid-cols-3 gap-6 text-start mt-8">
+
+                <!-- 1st box -->
+                <div class="shadow-md bg-white p-4">
+                    <i class="fa-solid fa-code text-3xl rounded-full bg-cyan-100 hover:bg-cyan-200"></i>
+                    <h1 class="text-left  font-bold text-2xl rounded">Custom Websites</h1>
+                    <p>From landing pages to full e-commerce stores. We build responsive, fast ,and SEO-friendly
+                        websites using modern tech stacks</p>
+                </div>
+
+                <!-- 2nd box -->
+                <div class="shadow-md bg-white p-4">
+                    <i class="fa-solid fa-mobile-screen text-3xl rounded-full bg-blue-100 hover:bg-blue-200"></i>
+                    <h1 class="text-left font-bold text-2xl rounded">Mobile Applications</h1>
+                    <p>
+                        Need an app for your business? We develop user-friendly Android and IOS Applications that engage
+                        your customers.
+                    </p>
+                </div>
+
+                <!-- 3rd box -->
+                <div class="shadow-md bg-white p-4">
+                    <i
+                        class="fa-solid fa-screwdriver-wrench text-3xl rounded-full bg-purple-100 hover:bg-violet-200"></i>
+                    <h1 class="text-left font-bold text-2xl rounded">Softwere Maintenance</h1>
+                    <p>
+                        We don't just buid; we support Get ongoing maintainece ,bug fixes,and feature updates for your
+                        existing projects.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Meet Our Team -->
+
+    <Section class="bg-white flex flex-col justify-center items-center h-auto">
+        <div class="">
+            <div class="text-center p-6">
+                <h4 class="text-center text-green-500">OUR DEVELOPERS</h4>
+            <h1 class="text-center font-bold text-3xl underline">Meet The Squad</h1>
+            <h3 class="text-center">A Collaborative team of 8 experts ready to handle your project.</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-4 m-9">
+
+                <!-- Team member 1  -->
+                <div class="m-6 pb-5 pt-6 text-center flex flex-col items-center md:mx-10 md:m-10">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/photo1.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Team member 2  -->
+
+                 <div class="pb-5 pt-6 text-center flex flex-col items-center md:mx-10 m-10">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/mypic4.png" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Team member 3  -->
+
+                <div class="pb-5 pt-6 text-center flex flex-col items-center md:mx-10 m-10">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/photo1.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Team member 4  -->
+                <div class="m-6  pb-5 pt-6 text-center flex flex-col items-center md:mx-10 md:m-10">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/mypic4.png" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- img 5 -->
+                 <div class="m-6  md:mx-10 pb-5 pt-6 text-center flex flex-col items-center">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/photo1.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- img 6 -->
+                 <div class="m-6  md:mx-10 pb-5 pt-6 text-center flex flex-col items-center">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/photo1.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- img 7 -->
+                 <div class="m-6  md:mx-10 pb-5 pt-6 text-center flex flex-col items-center">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/photo1.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- img 8 -->
+                 <div class="m-6  md:mx-10 pb-5 pt-6 text-center flex flex-col items-center">
+                    <!-- Hexagon Image -->
+                    <div class="hexagon w-36 h-36  mb-4 overflow-hidden">
+                        <img src="/demo3/photo/photo1.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <h3 class="font-bold text-center">Sr Hacker</h3>
+                    <h3 class="text-green-500 text-center">Team Leader</h3>
+                    <h3 class="text-center">Full Stack Architect</h3>
+
+                    <div class="mt-2 text-center flex flex-row">
+                        <a href="#"
+                            class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-square-github "></i></a>
+                        <a href="#"
+                            class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-cyan-400"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="flex flex-col justify-center items-center">
+                <div class="text-center">
+                    <div class="flex flex-col px-8"><h1 class="italic">Want to join our study group or hire us?</h1></div>
+                    
+                    <button
+                        class="shadow-4xl mb-8 p-4 mx-2  items-center text-center rounded hover:bg-cyan-300 font-bold animate-pulse border-2">View
+                        Portofolio</button>
+                </div>
+
+            </div>
+
+        </div>
+    </Section>
+
+
+
+    <!-- Feature Project  -->
+
+    <section class="bg-gray-100 shadow-2xl mx-auto">
+        <div class="mt-4 mx-auto px-10">
+            <h1 class="font-medium text-2xl px-12 mb-5 hover:underline ">Featured Projects</h1>
+            <div class="grid sm:grid-cols-1 sm:grid-cols-2 md:grid-cols-3 ">
+
+                <!-- div 1 -->
+                <div class="h-60 w-full sm:w-80 h-auto md:h-60 shadow-2xl mb-10  text-center flex-col mx-auto">
+                    <div class="h-1/2 bg-black p-10 text-white"><i
+                            class="fa-solid fa-bag-shopping text-5xl text-green-200"></i></div>
+                    <div class="h-1/2 bg-white text-start p-3  h-auto ">
+                        <h1 class="text-start font-medium">E-Commerce Platform</h1>
+                        <h3>Af full stack online store built for a local retail client using React and Node.js</h3>
+                        <span class="text-start px-2 m-1 bg-gray-300">React</span> <span
+                            class="text-start px-2 m-1 bg-gray-300 ">Node</span>
+                    </div>
+                </div>
+
+                <!-- div2 -->
+                <div class="h-60 w-full sm:w-80 h-auto md:h-60 shadow-2xl  mb-10  text-center flex-col mx-auto">
+                    <div class="h-1/2 bg-black text-white p-10"><i
+                            class="fa-solid fa-building-columns text-5xl text-blue-500"></i>
+                    </div>
+                    <div class="h-1/2 h-auto bg-white text-start p-3">
+                        <h1 class="text-start font-medium">College Management System</h1>
+                        <h3>A student portal and management system for educational institutes.</h3>
+                        <span class="text-start px-2 m-1 bg-gray-300">Java</span> <span
+                            class="text-start px-2 m-1 bg-gray-300">SQL</span>
+                    </div>
+                </div>
+
+                <!-- div 3 -->
+                <div class="h-60 w-full sm:w-80 h-auto md:h-60 shadow-2xl mb-10 text-center flex-col mx-auto">
+                    <div class="h-1/2 bg-black p-10 text-white"><i class="fa-solid fa-cloud text-5xl text-gray-400"></i>
+                    </div>
+                    <div class="h-1/2 bg-white text-start p-3 h-auto ">
+                        <h1 class="text-start font-medium">Wether Applications</h1>
+                        <h3>Af full stack online store built for a local retail client using React and Node.js</h3>
+                        <span class="text-start px-2 m-1 bg-gray-300">React</span> <span
+                            class="text-start px-2 m-1 bg-gray-300">Node</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer  -->
+
+    <section class="shadow-2xl bg-black grid grid-cols-1 md:grid-cols-2 min-h-96 p-4 md:p-8">
+        <div class="p-4 md:p-9">
+            <h1 class="text-start text-3xl md:text-4xl font-medium text-white">Hire Our Team</h1>
+            <h3 class="text-start text-white mb-4 text-sm md:text-bass">Ready to start your project? We offer
+                Professional development
+                Services at <br>competitive rates. Let's discuss your requirements.</h3>
+
+            <div class="flex flex-col sm:flex-row mb-2">
+                <span class="text-white  mx-4"><i class="fa-solid fa-location-dot"></i></span>
+                <span class="text-white">
+                    <h1 class="text-white">location <br>Tech Hub,University Campus</h1>
+                </span>
+            </div>
+            <div class="flex flex-col sm:flex-row mb-2">
+                <span class="text-white  mx-4"><i class="fa-regular fa-envelope"></i></span>
+                <span class="text-white">
+                    <h1 class="text-white">Email <br><a href="#">project@study.com</a></h1>
+                </span>
+            </div>
+            <div class="flex flex-col sm:flex-row mb-2">
+                <span class="text-white mx-4"><i class="fa-solid fa-phone"></i></span>
+                <span class="text-white">
+                    <h1 class="text-white">Call/Whatsapp <br><a href="">+91 4236562537</a></h1>
+                </span>
+            </div>
+
+        </div>
+
+        <!-- right form -->
+
+        <div class="flex flex-col p-5 mt-4 md:mt-9 m-2 md:m-10 bg-gray-500 rounded">
+
+            <form action="">
+                <div class="text-white text-start flex flex-col md:flex-row">
+                    <div class="w-full">
+                        <label for="name">Client Name</label>
+                        <input type="text" placeholder="Your Name" class="p-2 rounded text-black m-2 w-full">
+                    </div>
+
+                    <div class="">
+                        <label for="name">Email </label>
+                        <input type="email" placeholder="yahoo@gmail.com" class="p-2 rounded text-black m-2 w-full">
+                    </div>
+                </div>
+
+                <div class="text-start">
+                    <label for="name" class="flex text-white ">Project type</label>
+                    <select name="" id="" class="w-full p-2 rounded m-2 ">
+                        <option value="">
+
+                        </option>
+                        <option value="">
+                            Website Development
+                        </option>
+                        <option value="">
+                            App Development
+                        </option>
+                        <option value="">
+                            Ui Design
+                        </option>
+                    </select>
+                </div>
+
+                <div class="text-start">
+                    <label for="" class="flex text-gray-200">Project Details</label>
+                    <textarea name="" id="" placeholder="Describe Your requirements..."
+                        class="p-2 rounded shadow-2xl w-full m-2"></textarea>
+                </div>
+
+
+                <button
+                    class="w-full bg-cyan-400 font-bold text-white m-2 p-2 rounded text-center hover:bg-cyan-300">Submit
+                    Project Requests
+                </button>
+            </form>
+
+
+        </div>
+    </section>
+
+
+    <!-- last musibat -->
+
+    <footer class="bg-gray-800 w-full min-h-40 p-9">
+        <div class="grid md:grid-cols-4 justify-center text-center">
+            <div>
+                <div>
+                    <h1 class="text-2xl font-medium text-white m-2">STUDYDEV</h1>
+                </div>
+                <P class="text-gray-200 text-center m-3">
+                    A Professional team of developers delivering high-quality digital solutions for businesses and
+                    individuals.
+                </P>
+
+            </div>
+            <div>
+                <h1 class="text-xl font-medium text-white m-2">AJENCY</h1>
+                <h3 class="text-gray-200 text-center">About the Team</h3>
+                <h2 class="text-gray-200 text-center">Our Portofolio</h2>
+                <h3 class="text-gray-200 text-center mb-3">Hire Developers</h3>
+
+            </div>
+            <div>
+                <h3 class="text-xl font-medium text-white m-2">SERVICES</h3>
+                <h3 class="text-gray-200 text-center"> Web Design</h3>
+                <h2 class="text-gray-200 text-center">App Development</h2>
+                <h3 class="text-gray-200 text-center mb-3">Seo & Marketing</h3>
+
+            </div>
+            <div>
+                <H1 class="text-xl font-medium text-white my-5">CONTACT US</H1>
+                <div>
+                    <a href="#"
+                        class="inline-flex items-center justify-center w-10 h-10 rounded-full border-2 hover:bg-white"><i
+                            class="fa-brands fa-square-github"></i></a>
+                    <a href="#"
+                        class="inline-flex justify-center items-center mx-5  w-10 h-10 rounded-full border-2 hover:bg-white"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"
+                        class=" inline-flex justify-center items-center h-10 w-10 rounded-full border-2 hover:bg-white"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <hr class="bg-red-300 mt-4">
+        <div class="m-5 flex">
+            <span class="text-start m-5 ">&copy; 2025 Study Dev Team. All Rights Reserved</span>
+            <div class="flex text-end md:flex justify-end items-center">
+                <span class=" mx-3  ">Privacy</span><span>Terms.</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+    <script>
+        const menuBtn = document.getElementById('menubtn');
+        const menuItem = document.getElementById('menuItem');
+
+        menuBtn.addEventListener('click', () => {
+            menuItem.classList.toggle('hidden')
+        })
+    </script>
+</body>
+
+</html>
